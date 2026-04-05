@@ -163,15 +163,17 @@ The game features a **sci-fi aesthetic** with:
 
 Potential improvements for future versions:
 - Additional puzzle mechanics
-- Multiplayer support
 - Mobile optimization
-- VR/AR implementation
 - Extended narrative storyline
 - More interactive NPCs and dialogue systems
 
 ## License
 
-This project was developed for the Project 2 Market Event at BAU. All rights reserved.
+This project was developed for the Project 2 Market Event at BAU. All rights reserved to:
+Abdalrahman Atyani
+Motaz Shaheen
+Anas Daraghmah
+Ahmad Alshobaki
 
 ---
 
