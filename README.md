@@ -149,9 +149,10 @@ The game features a **sci-fi aesthetic** with:
 ## Credits
 
 ### Team
-- **Project Planner** - [Your Name]
-- **Game Developer** - [Your Name]
-- **Technical Artist** - [Your Name]
+- **Project Planner** - Motaz Shaheen
+- **Game Developer** - Motaz Shaheen, Abdalrahman Atyani
+- - **3D artist** - Anas Daraghmah, Ahmad Shobaki
+- **Technical Artist** - Abdalrahman Atyani
 
 ### Tools & Resources
 - **3D Modeling**: Blender
