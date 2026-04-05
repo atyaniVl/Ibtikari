@@ -29,6 +29,7 @@ In this immersive mini-game, players embark on a journey to help Ibtikari, the e
 - Multiple game scenes (Menu, Game, Win/Lose states)
 - Sound management and particle effects
 - Cutscene system for storytelling
+- BAU IT faculty environment
 
 ## Project Structure
 
