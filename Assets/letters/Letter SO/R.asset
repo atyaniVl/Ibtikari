@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39342d3dc235e4546b967a384545bb7c, type: 3}
+  m_Name: R
+  m_EditorClassIdentifier: 
+  letter: 82
+  letterImage_notLighten: {fileID: 21300000, guid: 4c960908a1cb30c4c91a63c0d608c64c, type: 3}
+  letterImage_lighten: {fileID: 21300000, guid: 6d14bc2265df1b740bcd6fd9099de0c1, type: 3}
+  letter3D: {fileID: 3416212203631048137, guid: f5f414b9de46bd74baaf580ef7e8a182, type: 3}
