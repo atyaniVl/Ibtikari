@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 9c8091e1554e7ef419b5ccca26842f59
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - walkSound: {fileID: 8300000, guid: 01d19ae9543ff81458cbe0e8a5b54485, type: 3}
+  - jumpSound: {fileID: 8300000, guid: 021a53fe1bf549e458478ee77100e62b, type: 3}
+  - collectSound: {fileID: 8300000, guid: e98619bc2909ece4fa52e73f36222686, type: 3}
+  - winSound: {fileID: 8300000, guid: 021a53fe1bf549e458478ee77100e62b, type: 3}
+  - loseSound: {fileID: 8300000, guid: 850eb1cc4f5d8db42af69cc718a96d7a, type: 3}
+  - hover: {fileID: 8300000, guid: f49972648addee24e8693046b5e444b3, type: 3}
+  - click: {fileID: 8300000, guid: 938c9f6d75e03c14faad7aab8317d3a6, type: 3}
+  - clear: {fileID: 8300000, guid: 15c2446b3f9a231428ea5fd1a124e188, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
