@@ -123,7 +123,7 @@ The project includes:
 - Sci-Fi UI sound effects pack for menu interactions
 - Background music and ambient sounds
 - Player action sound effects
-- Cutscene audio
+- Cutscene voice over
 
 ## Development Notes
 
