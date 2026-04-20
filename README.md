@@ -6,6 +6,21 @@
 
 In this immersive mini-game, players embark on a journey to help Ibtikari, the event's virtual character, recover their lost name during the market event. Players navigate through an interactive 3D environment, solving puzzles and exploring the event space to reunite Ibtikari with their identity.
 
+## ScreenShots
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/38e43f36-1300-4f2e-9eed-046ca45e5de4" />
+
+<p align="center">
+  <img width="300" alt="image" src="https://github.com/user-attachments/assets/7faa7f36-540a-4a5b-9c17-5f2de93077f3" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/66d50ac1-c932-413b-98df-3ea6d12a1904" />
+
+</p>
+
+<p align="center">
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/30ed3dd4-b281-4d90-951c-17e68481f2f5" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/cdfc5e96-e42f-46fd-af29-4fa948162674" />
+</p>
+
 ## Project Information
 
 - **Event**: Project 2 Market Event
